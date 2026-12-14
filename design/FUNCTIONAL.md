@@ -41,3 +41,8 @@ Fay as a fit and Erik as a part fit missing `lifting`.
 **Erik sees where he fits.** Erik opens match: Dana's need is on top, as a
 part fit. He also sees the gap `plumbing`, which two members need and
 nobody offers, and asks a friend outside the circle.
+
+## Later
+
+- Private needs, once a group can keep statements private: needs are often personal.
+- A member marks a need as met, and by whom.

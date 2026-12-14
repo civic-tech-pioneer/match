@@ -2,13 +2,6 @@
 
 Why this mod exists and what comes first. With `FUNCTIONAL.md` (what) and
 `TECHNICAL.md` (how) it is this mod's spec chain, in that order of truth.
-Status: incubating, parked (`../projects.toml`). Built on `../attitudes`.
-
-**Parked.** Written on the earlier `circle` draft, before the attitude
-layer. A circle is now a shared space (`../attitudes/design/TECHNICAL.md`
-section 8, foundation stage 5), and "statement" reads as attitude. This
-chain is rewritten on `attitudes` when the app is picked up; until then its
-circle references are history, not rules.
 
 ## Why
 
@@ -16,11 +9,6 @@ A group often holds what its members need: a skill, a tool, an hour of
 help. Nobody sees it, because each person knows only their own needs and
 offers. Match makes both explicit inside a circle and shows who could help
 whom, and what nobody in the circle can do.
-
-ComputeNet proved the views in two demos: `demo/skillmatch` (candidates'
-skills joined with jobs' required skills: who qualifies, the gap, supply
-against demand per skill) and `demo/exchange` (an order board of offers and
-requests across peers). Match is that join over a circle's statements.
 
 ## Goals
 
