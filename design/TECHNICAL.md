@@ -5,6 +5,8 @@ How match does what `FUNCTIONAL.md` says, on `../circle`'s interface
 
 ## 1. Kinds
 
+Realises: F-OFF-1, F-NEED-1
+
 | Kind | Subject | Value |
 |---|---|---|
 | `match.offer` | offer id (random, per author) | tags, text (at most 280 characters) |
@@ -14,6 +16,8 @@ A removal is circle's `retract` for the kind and subject. Offer and need
 ids are scoped by their author, so two members never collide.
 
 ## 2. The view
+
+Realises: F-VIEW-*
 
 A pure function of the current offers and needs of the circle's members:
 
@@ -37,15 +41,23 @@ is needed until circles grow far beyond a few hundred members.
 
 ## 3. Parts
 
+Realises: F-TAG-1, F-SAF-1
+
 - Logic: validates and normalizes tags (F-TAG-1), computes the views.
 - Page: my offers and needs, the needs I fit, the gap and the market.
 - Grants: `circle` calls and its `changed` event; private storage.
 
 ## 4. Tests
 
+Realises: – (the requirements' tests: F-VIEW-2, F-TAG-1)
+
 Contract tests with fixtures of statements: own need excluded (F-VIEW-2),
 part fit lists the missing tags, a retracted offer leaves the views, tag
 normalization makes `Van ` and `van` one tag.
+
+## Not designed yet
+
+None: every requirement has a section above.
 
 ## 5. Open questions
 

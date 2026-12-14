@@ -16,15 +16,21 @@ FUNCTIONAL.md` section 1) hold here too.
 
 ## 2. Requirements
 
-- **F-OFF-1** A member adds, changes and removes their offers. Each change is a draft until shared (circle F-STA-2).
+### 2.1 Offers and needs (serves M1)
+
+- **F-OFF-1** A member adds, changes and removes their offers. Each change is a draft until shared (circle `F-STA-2`).
 - **F-NEED-1** A member adds, changes and removes their needs, the same way.
 - **F-TAG-1** Tags are lowercased and trimmed. Match suggests tags already used in the circle while typing.
+- **F-SAF-1** Before the first share, match says that offers and needs are public (circle `F-SAF-2`).
+
+### 2.2 Views (serves M1, M2, M3, M4)
+
 - **F-VIEW-1** For each need, match shows its fits, then its part fits with the missing tags.
 - **F-VIEW-2** A member never shows as a fit for their own need.
 - **F-VIEW-3** Match shows the gap: each tag needed and not offered, with the needs that require it.
 - **F-VIEW-4** Match shows per tag the number of members who offer it and of needs that require it.
 - **F-VIEW-5** A member sees the needs they fit first.
-- **F-SAF-1** Before the first share, match says that offers and needs are public (circle F-SAF-2).
+
 
 ## 3. Journeys
 
