@@ -12,10 +12,10 @@ group and shows who could help whom, and what nobody in the group can do.
 
 ## Goals
 
-- **M1 Who could help whom.** For each need, the members whose offers cover it, fully or in part.
-- **M2 The gap.** What the group needs and nobody offers, so it knows to look outside.
-- **M3 The market.** Per tag, how many offer it and how many need it.
-- **M4 Matching suggests, people decide.** Match never assigns anyone to anything. Members contact
+- **V1 Who could help whom.** For each need, the members whose offers cover it, fully or in part.
+- **V2 The gap.** What the group needs and nobody offers, so it knows to look outside.
+- **V3 The market.** Per tag, how many offer it and how many need it.
+- **V4 Matching suggests, people decide.** Match never assigns anyone to anything. Members contact
   each other outside match.
 
 ## Non-goals
@@ -27,11 +27,11 @@ group and shows who could help whom, and what nobody in the group can do.
 ## Priorities
 
 1. Skills and help: a member states offers and needs as tags with a line of text, and sees the
-   fits, the gap and the market. Public, so only what a member is happy to say in public (M1, M2,
-   M3, M4).
+   fits, the gap and the market. Public, so only what a member is happy to say in public (V1, V2,
+   V3, V4).
 2. Private needs, once a group can keep statements private. Needs are often personal; this is
-   what makes match a mutual-aid tool (M1).
-3. A member marks a need as met, and by whom (M1).
+   what makes match a mutual-aid tool (V1).
+3. A member marks a need as met, and by whom (V1).
 
 ## Success
 
