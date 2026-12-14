@@ -2,6 +2,18 @@
 
 A record, newest first: never cite it as a rule.
 
+## 2026-12-14: vision on the project template (proposed, awaiting the human)
+
+The vision rewritten from the project VISION template of the spec skills (plugin 0.1.35). Each
+new or reworded sentence is a proposal for the human, listed in the rollout PR:
+
+- proposed for VISION: the statement (new)
+- proposed for VISION: Why and M2, "circle" read as "group"
+- proposed for VISION: VB1 and VB2, ids added; VB1 names watane's non-goal in words, not by path
+- proposed for VISION: Priorities, from the former "Order of work" ("circle Q3" and "once circle
+  is private" read as "once a group can keep statements private")
+- proposed for VISION: Success (new)
+
 ## 2026-12-14: split check
 
 - split check: none (complexity: the whole mod, nine requirements and four TECHNICAL sections, is
