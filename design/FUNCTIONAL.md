@@ -16,15 +16,21 @@ FUNCTIONAL.md` section 1) hold here too.
 
 ## 2. Requirements
 
-- **F-OFF-1** A member adds, changes and removes their offers. Each change is a draft until shared (circle F-STA-2).
+### 2.1 Offers and needs (serves V1)
+
+- **F-OFF-1** A member adds, changes and removes their offers. Each change is a draft until shared (circle `F-STA-2`).
 - **F-NEED-1** A member adds, changes and removes their needs, the same way.
 - **F-TAG-1** Tags are lowercased and trimmed. Match suggests tags already used in the circle while typing.
+- **F-SAF-1** Before the first share, match says that offers and needs are public (circle `F-SAF-2`).
+
+### 2.2 Views (serves V1, V2, V3, V4)
+
 - **F-VIEW-1** For each need, match shows its fits, then its part fits with the missing tags.
 - **F-VIEW-2** A member never shows as a fit for their own need.
 - **F-VIEW-3** Match shows the gap: each tag needed and not offered, with the needs that require it.
 - **F-VIEW-4** Match shows per tag the number of members who offer it and of needs that require it.
 - **F-VIEW-5** A member sees the needs they fit first.
-- **F-SAF-1** Before the first share, match says that offers and needs are public (circle F-SAF-2).
+
 
 ## 3. Journeys
 
@@ -35,3 +41,8 @@ Fay as a fit and Erik as a part fit missing `lifting`.
 **Erik sees where he fits.** Erik opens match: Dana's need is on top, as a
 part fit. He also sees the gap `plumbing`, which two members need and
 nobody offers, and asks a friend outside the circle.
+
+## Later
+
+- Private needs, once a group can keep statements private: needs are often personal.
+- A member marks a need as met, and by whom.

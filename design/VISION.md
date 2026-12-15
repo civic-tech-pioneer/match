@@ -1,48 +1,41 @@
-# Match: vision
+# match: vision
 
-Why this mod exists and what comes first. With `FUNCTIONAL.md` (what) and
-`TECHNICAL.md` (how) it is this mod's spec chain, in that order of truth.
-Status: incubating, parked (`../projects.toml`). Built on `../attitudes`.
-
-**Parked.** Written on the earlier `circle` draft, before the attitude
-layer. A circle is now a shared space (`../attitudes/design/TECHNICAL.md`
-section 8, foundation stage 5), and "statement" reads as attitude. This
-chain is rewritten on `attitudes` when the app is picked up; until then its
-circle references are history, not rules.
+Match is for the members of a group who need help or can give it: it shows who could help whom,
+and what nobody in the group can do, from each member's own needs and offers, unlike a
+marketplace that prices help or ranks the people who give it.
 
 ## Why
 
-A group often holds what its members need: a skill, a tool, an hour of
-help. Nobody sees it, because each person knows only their own needs and
-offers. Match makes both explicit inside a circle and shows who could help
-whom, and what nobody in the circle can do.
-
-ComputeNet proved the views in two demos: `demo/skillmatch` (candidates'
-skills joined with jobs' required skills: who qualifies, the gap, supply
-against demand per skill) and `demo/exchange` (an order board of offers and
-requests across peers). Match is that join over a circle's statements.
+A group often holds what its members need: a skill, a tool, an hour of help. Nobody sees it,
+because each person knows only their own needs and offers. Match makes both explicit inside the
+group and shows who could help whom, and what nobody in the group can do.
 
 ## Goals
 
-- **M1 Who could help whom.** For each need, the members whose offers
-  cover it, fully or in part.
-- **M2 The gap.** What the circle needs and nobody offers, so it knows to
-  look outside.
-- **M3 The market.** Per tag, how many offer it and how many need it.
-- **M4 Matching suggests, people decide.** Match never assigns anyone to
-  anything. Members contact each other outside match.
-
-## Order of work
-
-1. Skills and help: offers and needs as tags with a line of text. Fit,
-   gap and market views. Public, so only things a member is happy to say
-   in public (circle Q3).
-2. Private needs, once circle is private. Needs are often personal; this is
-   the stage that makes match a mutual-aid tool.
-3. A member marks a need as met, and by whom.
+- **V1 Who could help whom.** A member with a need finds the members who could help, fully or in
+  part.
+- **V2 The gap.** A group knows what it needs and nobody in it offers, so it can look outside.
+- **V3 The market.** A member sees where the group's help is scarce or plentiful, so they
+  know what is most worth offering.
+- **V4 Matching suggests, people decide.** Members choose for themselves whom to help and whom to
+  ask, and contact each other outside match.
 
 ## Non-goals
 
-- No money, prices, credits or balances (`spec/VISION.md`: no token,
-  payment or allocation mechanism). An offer is not a sale.
-- No reputation scores.
+- **VB1** No money, prices, credits or balances: an offer is not a sale.
+- **VB2** No reputation scores.
+- **VB3** Match never assigns anyone to anything.
+
+## Priorities
+
+1. Skills and help: a member states what they offer and need, and sees the fits, the gap and the
+   market. Public, so only what a member is happy to say in public (V1, V2, V3, V4).
+2. Private needs, once a group can keep what a member says private. Needs are often personal; this is
+   what makes match a mutual-aid tool (V1).
+3. A member marks a need as met, and by whom (V1).
+
+## Success
+
+- In a group, a member who states a need sees which members could help fully and which in part,
+  with what they lack; each member sees the needs they fit first, and the group sees the kinds of
+  help it needs and nobody offers. Nobody is assigned, and no price or score appears.
